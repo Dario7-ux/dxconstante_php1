@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <title>PRUEBA</title>
+
+    <!-- Bootstrap 5 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tus estilos ORIGINALES -->
+    <style type="text/css">
+        #background {
+            position: absolute;
+            width: 99%;
+            height: 130%;
+            z-index: -1;
+        }
+
+        #fixed {
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Fondo -->
+    <img id="background" src="Imagenes/fondo.jpg" alt="Fondo">
+
+    <!-- Contenido centrado -->
+    <div id="fixed" class="d-flex justify-content-center align-items-center vh-100">
+
+        <div class="container text-center" style="max-width:900px;">
+
+            <!-- Logo -->
+            <div class="mb-4">
+                <img src="Imagenes/selloespe.jpg" alt="ESPE" height="100">
+            </div>
+
+            <!-- Títulos -->
+            <h2>DEPARTAMENTO DE CIENCIAS DE LA COMPUTACIÓN</h2>
+            <h2>INGENIERÍA EN TECNOLOGIAS</h2>
+            <h3 class="mb-4">APLICACIONES DE TECNOLOGIAS WEB - PHP BÁSICO</h3>
+
+            <!-- Datos -->
+            <div class="text-start mx-auto mb-4 p-3 border rounded bg-light" style="max-width:400px; color:#1f1450;">
+                <h5 class="mb-1"><strong>Integrante:</strong> DARIO CONSTANTE</h5>
+                <h5 class="mb-1"><strong>NRC:</strong> 4779</h5>
+                <h5 class="mb-0"><strong>Fecha:</strong> 27/11/2025</h5>
+            </div>
+
+
+            <!-- Tabla -->
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover bg-white">
+                    <thead class="table-dark">
+                        <tr>
+                            <th class="text-center">Ejercicio</th>
+                            <th class="text-center">Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-center"><a href="1_CEDULA/cedula.php"
+                                    class="btn btn-outline-primary fw-bold">1</a></td>
+                            <td>Verificar una cédula</td>
+                        </tr>
+                        <tr>
+                            <td class="text-center"><a href="2_TrianguloPascal/pascal.php"
+                                    class="btn btn-outline-primary fw-bold">2</a></td>
+                            <td>Imprimir el triángulo de Pascal</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
